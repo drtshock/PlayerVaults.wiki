@@ -2,7 +2,7 @@
 ### Setting up Maven
 ```        
 <repository>
-  <id>factions-repo</id>
+  <id>playervaults-repo</id>
   <url>http://ci.ender.zone/plugin/repository/everything/</url>
 </repository>
 ```
